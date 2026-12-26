@@ -52,7 +52,7 @@
 <main>
   <div class="brand">SCENE<span>SPOT</span></div>
   <h1>Политика конфиденциальности<br>Privacy Policy</h1>
-  <div class="meta">Действует с 1 декабря 2026 г. · Effective December 1, 2026</div>
+  <div class="meta">Действует с 26 декабря 2026 г. · Effective December 26, 2026</div>
   <nav><a href="#ru">Русский</a><a href="#en">English</a></nav>
 
   <!-- ============================== RUSSIAN ============================== -->
@@ -73,13 +73,13 @@
     <h2>2. Какие данные использует приложение и зачем</h2>
     <h3>Камера</h3>
     <p>Камера нужна, чтобы сфотографировать место. Снимок <strong>не отправляется</strong> никуда: он сохраняется
-      только во внутренней папке приложения на вашем телефоне, вместе с найденными фильмами («Находки»).
+      только во внутренней папке приложения на вашем телефоне, вместе с найденными фильмами («Находки») или у места, где вы побывали («Мои места»).
       Доступ к камере запрашивается системой iOS, его можно отключить в Настройках.</p>
 
     <h3>Фото из галереи</h3>
     <p>Вы можете выбрать фото из своей галереи. Приложение видит <strong>только выбранный снимок</strong>, а не всю
       галерею. Из него берутся координаты места съёмки (геометка), по ним ищутся фильмы — так же, как по вашей
-      геолокации. Само фото <strong>никуда не отправляется</strong>: его копия сохраняется только в «Находках» на телефоне.</p>
+      геолокации. Само фото <strong>никуда не отправляется</strong>: его копия сохраняется только на телефоне, в «Находках» или в «Моих местах».</p>
 
     <h3>Геолокация</h3>
     <p>Геолокация используется только пока приложение открыто — чтобы найти фильмы, сериалы и известных людей
@@ -92,8 +92,18 @@
       вашего последнего местоположения (чтобы сначала искать поблизости) отправляются в сервис поиска адресов
       (раздел 3).</p>
 
+    <h3>Поиск фильма</h3>
+    <p>Если вы ищете фильм или сериал по названию, введённый текст отправляется в Wikidata (раздел 3).</p>
+
+    <h3>«Мои места»</h3>
+    <p>Когда вы нажимаете «Я здесь», приложение один раз сверяет ваше местоположение с местом съёмок прямо на телефоне;
+      ваши координаты при этом не сохраняются и никуда не отправляются. Отметки, ваши фото мест и комментарии к ним
+      хранятся <strong>только на вашем телефоне</strong>. Карточку с фото видят другие, только если вы сами отправите её
+      через кнопку «Поделиться»; скрытых данных снимка (координат, модели телефона) в карточке нет, а комментарий
+      попадает на неё, только если вы это включите.</p>
+
     <h3>Данные на вашем телефоне</h3>
-    <p>На телефоне хранятся: ваши находки (фото, координаты места, найденные фильмы и люди), отметки «Избранное»
+    <p>На телефоне хранятся: ваши находки (фото, координаты места, найденные фильмы и люди), «Мои места», отметки «Хочу»
       и настройки (язык, радиус поиска). Эти данные <strong>не покидают ваш телефон</strong>. Находку можно удалить в
       приложении (долгое нажатие на карточку); все данные удаляются вместе с приложением.</p>
 
@@ -102,7 +112,7 @@
       они получают IP-адрес вашего устройства и обрабатывают запросы по своим правилам:</p>
     <table>
       <tr><th>Сервис</th><th>Что получает</th><th>Зачем</th></tr>
-      <tr><td>Wikidata и Wikimedia (Wikimedia Foundation)</td><td>координаты места поиска</td><td>найти фильмы, сериалы, известных людей и город рядом</td></tr>
+      <tr><td>Wikidata и Wikimedia (Wikimedia Foundation)</td><td>координаты места поиска; введённое название фильма</td><td>найти фильмы, сериалы, известных людей и город рядом</td></tr>
       <tr><td>OpenStreetMap Nominatim (OpenStreetMap Foundation)</td><td>введённый адрес; примерный район для поиска поблизости</td><td>найти место по адресу или названию</td></tr>
       <tr><td>Apple (карты и геокодирование iOS)</td><td>координаты, введённый адрес</td><td>показать карту, найти адрес, определить страну</td></tr>
       <tr><td>Cloudflare (Cloudflare, Inc.)</td><td>только технический запрос: без координат и без данных о вас</td><td>загрузить актуальный список мест съёмок и фото мест</td></tr>
@@ -161,13 +171,13 @@
     <h2>2. What data the app uses and why</h2>
     <h3>Camera</h3>
     <p>The camera is used to take a photo of a place. The photo is <strong>never uploaded</strong>: it is saved only in
-      the app's private folder on your phone, together with the films found ("Discoveries"). Camera access is
+      the app's private folder on your phone, together with the films found ("Discoveries") or with a place you visited ("My places"). Camera access is
       requested by iOS and can be turned off in Settings.</p>
 
     <h3>Photos from your library</h3>
     <p>You can choose a photo from your library. The app sees <strong>only the photo you pick</strong>, not your whole
       library. It reads where the photo was taken (its location tag) and searches for films there, the same way as
-      with your location. The photo itself is <strong>never uploaded</strong>: a copy is kept only in "Discoveries" on your phone.</p>
+      with your location. The photo itself is <strong>never uploaded</strong>: a copy is kept only on your phone, in "Discoveries" or "My places".</p>
 
     <h3>Location</h3>
     <p>Location is used only while the app is open — to find films, series and famous people near you and to show
@@ -179,8 +189,18 @@
     <p>When you type an address or place name, that text and, if you allowed location access, the approximate area
       of your last known location (to prefer nearby results) are sent to an address search service (section 3).</p>
 
+    <h3>Film search</h3>
+    <p>When you search for a film or series by title, the text you type is sent to Wikidata (section 3).</p>
+
+    <h3>"My places"</h3>
+    <p>When you tap "I'm here", the app compares your location with the filming place once, on the phone itself; your
+      coordinates are not stored or sent anywhere. Your marks, your photos of places and your comments are kept
+      <strong>on your phone only</strong>. Others see a card with your photo only if you send it yourself with "Share";
+      the card carries none of the photo's hidden data (coordinates, phone model), and your comment appears on it only
+      if you turn that on.</p>
+
     <h3>Data on your phone</h3>
-    <p>Stored on your phone: your discoveries (photo, place coordinates, films and people found), "Saved" marks and
+    <p>Stored on your phone: your discoveries (photo, place coordinates, films and people found), "My places", "Want" marks and
       settings (language, search radius). This data <strong>never leaves your phone</strong>. You can delete a discovery in the
       app (long-press its card); all data is removed when you delete the app.</p>
 
@@ -189,7 +209,7 @@
       device's IP address and process requests under their own policies:</p>
     <table>
       <tr><th>Service</th><th>What it receives</th><th>Purpose</th></tr>
-      <tr><td>Wikidata and Wikimedia (Wikimedia Foundation)</td><td>coordinates of the searched place</td><td>find films, series, famous people and the city nearby</td></tr>
+      <tr><td>Wikidata and Wikimedia (Wikimedia Foundation)</td><td>coordinates of the searched place; the typed film title</td><td>find films, series, famous people and the city nearby</td></tr>
       <tr><td>OpenStreetMap Nominatim (OpenStreetMap Foundation)</td><td>the typed address; approximate area for nearby results</td><td>find a place by address or name</td></tr>
       <tr><td>Apple (iOS maps and geocoding)</td><td>coordinates, the typed address</td><td>show the map, find an address, determine the country</td></tr>
       <tr><td>Cloudflare (Cloudflare, Inc.)</td><td>only a technical request: no coordinates and no data about you</td><td>download the current list of filming places and place photos</td></tr>
